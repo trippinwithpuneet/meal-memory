@@ -11,8 +11,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Meal Memory — Dinner, decided. For the whole house.">
 <meta property="og:description" content="The shared weekly meal planner that keeps your household on the same page.">
-<meta property="og:url" content="https://mealmemory.app">
-<meta property="og:image" content="https://mealmemory.app/icon-1024.png">
+<meta property="og:url" content="https://trippinwithpuneet.github.io/meal-memory/">
+<meta property="og:image" content="https://trippinwithpuneet.github.io/meal-memory/icon-1024.png">
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" type="image/png" href="favicon.png">
@@ -26,7 +26,7 @@
 <!-- ===================== NAV ===================== -->
 <header>
   <nav class="nav" aria-label="Primary">
-    <a class="brand" href="/" aria-label="Meal Memory home">
+    <a class="brand" href="index.html" aria-label="Meal Memory home">
       <img class="mark" src="logo.png" alt="" width="32" height="32" decoding="async"> Meal Memory
     </a>
     <div class="links">
@@ -35,7 +35,7 @@
         <a href="#how">How it works</a>
         <a href="#pricing">Pricing</a>
       </span>
-      <a class="navcta" href="#waitlist">Get the app</a>
+      <a class="navcta" href="#follow">Follow along</a>
     </div>
   </nav>
 </header>
@@ -51,11 +51,11 @@
         <p class="sub">Meal Memory is the shared weekly meal planner that keeps your household on the same page — one plan that syncs, a grocery list that builds itself, and recipe ideas from whatever's already in your fridge.</p>
         <div class="cta-row">
           <!-- App Store CTA placeholder. TODO: replace href with the real App Store URL at launch. -->
-          <a class="appstore" href="#waitlist" aria-label="Coming soon to the App Store — join the waitlist">
+          <a class="appstore" href="#follow" aria-label="Coming soon to the App Store — follow the project">
             <svg viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
             <span><span class="sm">Coming soon to the</span><br><span class="lg">App Store</span></span>
           </a>
-          <div class="cta-note"><b>Free to plan.</b><br>Pro from $2.99/mo.</div>
+          <div class="cta-note"><b>Free to plan.</b><br>Pro planned from $2.99/mo.</div>
         </div>
       </div>
 
@@ -158,8 +158,9 @@
     <!-- ===================== PRICING ===================== -->
     <section class="section" id="pricing" aria-labelledby="pricing-title">
       <div class="sec-head">
-        <span class="k">Simple pricing</span>
+        <span class="k">Planned pricing</span>
         <h2 id="pricing-title" class="serif">Free to plan. Pro when you're ready.</h2>
+        <p>Meal Memory isn't on the App Store yet. These are the prices we plan to launch with, and they may change.</p>
       </div>
       <div class="ptable">
         <div class="pcard">
@@ -177,7 +178,7 @@
           </ul>
           <p class="pnote">The 25 recipes and 10 imports are one-off totals, not monthly
             allowances. Everything else here is unlimited and stays free.</p>
-          <a class="pbtn ghost" href="#waitlist">Start free</a>
+          <a class="pbtn ghost" href="#follow">Free at launch</a>
         </div>
         <div class="pcard pro">
           <span class="ptag">Meal Memory Pro</span>
@@ -197,33 +198,20 @@
           <p class="pnote">Everything in Free, plus the above. Imports are unlimited under
             fair use — a per-day ceiling exists only to stop abuse, and normal cooking
             never reaches it. Lifetime is a one-time purchase and never renews.</p>
-          <a class="pbtn solid" href="#waitlist">Go Pro at launch</a>
+          <a class="pbtn solid" href="#follow">Coming at launch</a>
         </div>
       </div>
     </section>
   </div>
 </main>
 
-<!-- ===================== FOOTER + WAITLIST ===================== -->
+<!-- ===================== FOOTER + FOLLOW ===================== -->
 <footer class="footer">
   <div class="footin">
-    <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
-      <h3 class="serif" id="waitlist-title">Be first in the kitchen.</h3>
-      <p>Join the waitlist for launch news, early-access invites, and a lifetime discount.</p>
-      <!--
-        TODO (waitlist backend): this form has NO backend yet.
-        Replace action="#" with a real endpoint (e.g. Formspree, Buttondown,
-        ConvertKit, or a Supabase edge function) and remove the demo JS handler below.
-      -->
-      <form class="wform" action="#" method="post" novalidate>
-        <div class="field">
-          <label class="visually-hidden" for="wl-email">Email address</label>
-          <input id="wl-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required>
-        </div>
-        <button type="submit">Join waitlist</button>
-      </form>
-      <p class="form-note" id="wl-note">We'll only email you about Meal Memory. No spam, unsubscribe anytime.</p>
-      <p class="form-status" id="wl-status" role="status" aria-live="polite"></p>
+    <section class="waitlist" id="follow" aria-labelledby="follow-title">
+      <h3 class="serif" id="follow-title">Follow along.</h3>
+      <p>Meal Memory is still being built, in the open. See the code and progress on GitHub.</p>
+      <a class="pbtn solid" href="https://github.com/trippinwithpuneet/meal-memory" rel="noopener">See it on GitHub</a>
     </section>
 
     <nav class="flinks" aria-label="Footer">
@@ -231,7 +219,7 @@
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
       <a href="support.html">Support</a>
-      <a href="mailto:support@mealmemory.app">Contact</a>
+      <a href="https://github.com/trippinwithpuneet/meal-memory/issues" rel="noopener">Contact</a>
     </nav>
   </div>
   <div class="fbottom">
@@ -239,29 +227,6 @@
     <div>Made with <span aria-hidden="true">🧡</span> &amp; a full fridge</div>
   </div>
 </footer>
-
-<script>
-  /* Demo-only waitlist handler. No data leaves the browser.
-     TODO: remove this once a real backend endpoint is wired into the form. */
-  (function () {
-    var form = document.querySelector('.wform');
-    if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var email = form.querySelector('input[type="email"]');
-      var status = document.getElementById('wl-status');
-      if (!email.value || email.validity.typeMismatch || !email.validity.valid) {
-        status.style.color = 'var(--terracotta)';
-        status.textContent = 'Please enter a valid email address.';
-        email.focus();
-        return;
-      }
-      status.style.color = 'var(--sage)';
-      status.textContent = 'Thanks! You’re on the list — we’ll be in touch before launch.';
-      form.reset();
-    });
-  })();
-</script>
 
 </body>
 </html>
