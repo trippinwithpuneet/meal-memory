@@ -26,7 +26,9 @@ DERIVED="$BASE/DerivedData"
 LOG="$BASE/refresh.log"
 APP="$DERIVED/Build/Products/Debug-iphoneos/MealMemory.app"
 
-DEVICE_UDID="00008110-0006383C3C78801E"   # Rachel's iPhone 13 mini
+# Kept out of git. Set DEVICE_UDID, or put the ID in ~/.meal-memory-dogfood/device-udid.
+# Find it with: xcrun devicectl list devices
+DEVICE_UDID="${DEVICE_UDID:-$(cat "$BASE/device-udid" 2>/dev/null)}"
 TEAM="Q3JN42F5ST"                          # Puneet Jain (Personal Team)
 BUNDLE_ID="com.puneetjain.mealmemory"
 RENEW_WITHIN_DAYS="${RENEW_WITHIN_DAYS:-3}"                        # rebuild when the profile has ≤ this left
@@ -43,6 +45,11 @@ if [ -f "$LOG" ] && [ "$(wc -c < "$LOG")" -gt 1000000 ]; then
 fi
 
 log "--- refresh check ---"
+
+if [ -z "$DEVICE_UDID" ]; then
+  log "no device ID — set DEVICE_UDID or create $BASE/device-udid"
+  exit 1
+fi
 
 # ── 1. Is a rebuild actually needed? ────────────────────────────────────────
 # The embedded profile in the last build we installed is the best local proxy
