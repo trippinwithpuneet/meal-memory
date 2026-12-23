@@ -35,7 +35,7 @@ If nothing is planned, tell **What can I cook?** what's in your fridge. It ranks
 | Pinterest | Working |
 | Instagram | Working, when the recipe is in the caption |
 | YouTube | Shorts work. Regular videos need a YouTube API key. The recipe must be in the description or on a linked page |
-| TikTok | Built, not yet tested on real posts |
+| TikTok | Not supported yet, because TikTok blocks automated reading of its pages |
 
 Many recipe sites publish their recipes in a structured format, which the app reads directly without AI. For everything else, Claude turns the caption or page text into ingredients and steps.
 
@@ -58,4 +58,4 @@ More in the [eval guide](docs/reference-evals.md).
 - [Getting started](docs/tutorial-getting-started.md)
 - [Architecture](docs/explanation-architecture.md)
 - [All documentation](docs/README.md)
-- [Website source](website/) (not published yet)
+- [Website](https://trippinwithpuneet.github.io/meal-memory/)
